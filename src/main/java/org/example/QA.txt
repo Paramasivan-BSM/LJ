@@ -1,0 +1,7 @@
+OOPs ->
+
+1. Class & Objects -> Blue Prints
+2. Inheritence
+3. Polymorphism
+4. Abstraction
+5 .Encapsulation
